@@ -122,6 +122,8 @@ OperaHPC Project, co-funded by the European Union.
   - Institut Pprime, CNRS
 - Mhadji Abdoussalam
   - Institut Pprime
+- Carole Nadot-Martin
+  - Institut Pprime, CNRS
 
 ![](img/AMartin.png)
 
